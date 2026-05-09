@@ -1,4 +1,5 @@
-## Hi there 👋
+## Hi there 👋 
+📚 estudiante de primer año en la licenciatura de programación.
 
 <!--
 **lsoria432-arch/lsoria432-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
